@@ -1,24 +1,18 @@
 .PHONY: all clean
 
-CC       = arm-none-eabi-gcc
-CFLAGS   = -Wall -Wextra -g -mcpu=cortex-m33 -mthumb -mfloat-abi=soft
-LDSCRIPT = targets/rp2350.ld
-LDFLAGS  = -nostdlib -T $(LDSCRIPT)
-BUILD    = build
+CC      = arm-none-eabi-gcc
+CFLAGS  = -Wall -Wextra -g -mcpu=cortex-m33 -mthumb -mfloat-abi=soft
+LDFLAGS = -nostdlib -T targets/rp2350.ld
 
-VERSIONS = verifypin_v0
-ELFS     = $(foreach v,$(VERSIONS),$(BUILD)/$(v)_O0.elf $(BUILD)/$(v)_O2.elf)
+all: build/verifypin_v0_O0.elf build/verifypin_v0_O2.elf
 
-all: $(ELFS)
+build/verifypin_v0_O0.elf: targets/verifypin_v0.c targets/rp2350.ld
+	mkdir -p build
+	$(CC) $(CFLAGS) -O0 $(LDFLAGS) -o build/verifypin_v0_O0.elf targets/verifypin_v0.c
 
-$(BUILD)/%_O0.elf: targets/%.c $(LDSCRIPT) | $(BUILD)
-	$(CC) $(CFLAGS) -O0 $(LDFLAGS) -o $@ $<
-
-$(BUILD)/%_O2.elf: targets/%.c $(LDSCRIPT) | $(BUILD)
-	$(CC) $(CFLAGS) -O2 $(LDFLAGS) -o $@ $<
-
-$(BUILD):
-	mkdir -p $@
+build/verifypin_v0_O2.elf: targets/verifypin_v0.c targets/rp2350.ld
+	mkdir -p build
+	$(CC) $(CFLAGS) -O2 $(LDFLAGS) -o build/verifypin_v0_O2.elf targets/verifypin_v0.c
 
 clean:
-	rm -rf $(BUILD)
+	rm -rf build
