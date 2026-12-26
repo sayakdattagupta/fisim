@@ -18,16 +18,19 @@ def load_firmware(elf_path, mu):
         mu.mem_write(address, data)
 
 
-def run_verify_pin(elf_path, mu, PIN):
+def run_verify_pin(elf_path, mu, PIN, limit=5000):
+    STOP_ADDR = 0x10001000
     upin_addr = get_symbol_addr(elf_path, "upin")
     verify_pin = get_symbol_addr(elf_path, "verify_pin")
     mu.mem_write(upin_addr, bytes.fromhex(PIN))
-    sp_addr = 0x20002000
-    lr_addr = 0x10001001
+    sp_addr = 0x20082000
+    lr_addr = STOP_ADDR | 1
     mu.reg_write(UC_ARM_REG_SP, sp_addr)
     mu.reg_write(UC_ARM_REG_LR, lr_addr)
-    mu.emu_start((verify_pin | 1), 0x10001000)
-    return mu.reg_read(UC_ARM_REG_R0)
+    mu.emu_start((verify_pin | 1), STOP_ADDR, count=limit)
+    cval = mu.reg_read(UC_ARM_REG_PC)
+    rval = mu.reg_read(UC_ARM_REG_R0)
+    return [rval, cval == STOP_ADDR]
 
 
 if __name__ == "__main__":
@@ -38,8 +41,8 @@ if __name__ == "__main__":
     elf_path = sys.argv[1]
 
     for PIN in ["deadbeef", "11223344"]:
-        mu = create_m33_emu()
-        load_firmware(elf_path, mu)
-
-        res = run_verify_pin(elf_path, mu, PIN)
-        print(f"PIN: {PIN}, result: {res}")
+        for lcount in [5000, 10]:
+            mu = create_m33_emu()
+            load_firmware(elf_path, mu)
+            res = run_verify_pin(elf_path, mu, PIN, lcount)
+            print(f"PIN: {PIN}, Result: {res[0]}, Finished: {res[1]}")
