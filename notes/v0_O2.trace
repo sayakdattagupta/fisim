@@ -1,0 +1,24 @@
+PIN: deadbeef, Length: 49
+PIN: 11223344, Length: 21
+0x10000024: 2 movs r3, #0
+0x10000026: 2 push {r4, r5, lr}
+0x10000028: 4 ldr.w lr, [pc, #0x40]
+0x1000002c: 2 ldr r5, [pc, #0x40]
+0x1000002e: 4 ldr.w r4, [lr]
+0x10000032: 2 str r3, [r5]
+0x10000034: 2 cmp r4, r3
+0x10000036: 2 ble #0x10000068
+0x10000038: 4 add.w r3, lr, #4
+0x1000003c: 2 adds r2, r5, #4
+0x1000003e: 4 add.w ip, lr, #8
+0x10000042: 2 ldrb r0, [r3]
+0x10000044: 2 ldrb r1, [r2]
+0x10000046: 2 adds r3, #1
+0x10000048: 2 cmp r0, r1
+0x1000004a: 4 add.w r2, r2, #1
+0x1000004e: 2 bne #0x10000062
+0x10000062: 2 subs r4, #1
+0x10000064: 4 str.w r4, [lr]
+0x10000068: 2 movs r0, #0
+0x1000006a: 2 pop {r4, r5, pc}
+PIN: deadbe00, Length: 45
