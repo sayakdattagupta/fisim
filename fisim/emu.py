@@ -1,6 +1,5 @@
 import sys
 from fisim.elf import load_segments, get_symbol_addr
-from fisim.harness import dissect_dict
 from unicorn import *
 from unicorn.arm_const import *
 
@@ -63,7 +62,6 @@ if __name__ == "__main__":
             print(
                 f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, auth_val: {result[2]}, tryc_val: {result[3]} Error: {'None' if res['errcode'] == '' else res['errcode']}"
             )
-            print(f"{dissect_dict(res)}")
 
     mu = create_m33_emu()
     res = run_verify_pin(elf_path, mu, "", lcount)
@@ -71,4 +69,3 @@ if __name__ == "__main__":
     print(
         f"PIN: EMPTY CHIP, Result: {result[0]}, Finished: {result[1]}, auth_val: {result[2]}, tryc_val: {result[3]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
     )
-    print(f"{dissect_dict(res)}")
