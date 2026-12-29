@@ -1,5 +1,6 @@
 import sys
 from fisim.elf import load_segments, get_symbol_addr
+from fisim.harness import dissect_dict
 from unicorn import *
 from unicorn.arm_const import *
 
@@ -23,6 +24,8 @@ def run_verify_pin(elf_path, mu, PIN, limit=5000):
     STOP_ADDR = 0x10001000
     upin_addr = get_symbol_addr(elf_path, "upin")
     verify_pin = get_symbol_addr(elf_path, "verify_pin")
+    auth_addr = get_symbol_addr(elf_path, "auth")
+    tryc_addr = get_symbol_addr(elf_path, "tryc")
     mu.mem_write(upin_addr, bytes.fromhex(PIN))
     sp_addr = 0x20082000
     lr_addr = STOP_ADDR | 1
@@ -35,8 +38,10 @@ def run_verify_pin(elf_path, mu, PIN, limit=5000):
         err = e
     cval = mu.reg_read(UC_ARM_REG_PC)
     rval = mu.reg_read(UC_ARM_REG_R0)
+    auth_val = int.from_bytes(mu.mem_read(auth_addr, 4), "little", signed=True)
+    tryc_val = int.from_bytes(mu.mem_read(tryc_addr, 4), "little", signed=True)
     return {
-        "result": (rval, cval == STOP_ADDR),
+        "result": (rval, cval == STOP_ADDR, auth_val, tryc_val),
         "finished": (err == ""),
         "errcode": err,
     }
@@ -56,12 +61,14 @@ if __name__ == "__main__":
             res = run_verify_pin(elf_path, mu, PIN, lcount)
             result = res["result"]
             print(
-                f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
+                f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, auth_val: {result[2]}, tryc_val: {result[3]} Error: {'None' if res['errcode'] == '' else res['errcode']}"
             )
+            print(f"{dissect_dict(res)}")
 
     mu = create_m33_emu()
-    res = run_verify_pin(elf_path, mu, "44444444", lcount)
+    res = run_verify_pin(elf_path, mu, "", lcount)
     result = res["result"]
     print(
-        f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
+        f"PIN: EMPTY CHIP, Result: {result[0]}, Finished: {result[1]}, auth_val: {result[2]}, tryc_val: {result[3]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
     )
+    print(f"{dissect_dict(res)}")
