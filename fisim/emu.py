@@ -9,6 +9,7 @@ def create_m33_emu():
     mu.ctl_set_cpu_model(UC_CPU_ARM_CORTEX_M33)
     mu.mem_map(0x10000000, 4 * 1024 * 1024, UC_PROT_READ | UC_PROT_EXEC)
     mu.mem_map(0x20000000, 520 * 1024, UC_PROT_ALL)
+    mu.mem_write(0x10000000, b"\xff" * 4 * 1024 * 1024)
     return mu
 
 
@@ -27,10 +28,18 @@ def run_verify_pin(elf_path, mu, PIN, limit=5000):
     lr_addr = STOP_ADDR | 1
     mu.reg_write(UC_ARM_REG_SP, sp_addr)
     mu.reg_write(UC_ARM_REG_LR, lr_addr)
-    mu.emu_start((verify_pin | 1), STOP_ADDR, count=limit)
+    err = ""
+    try:
+        mu.emu_start((verify_pin | 1), STOP_ADDR, count=limit)
+    except UcError as e:
+        err = e
     cval = mu.reg_read(UC_ARM_REG_PC)
     rval = mu.reg_read(UC_ARM_REG_R0)
-    return [rval, cval == STOP_ADDR]
+    return {
+        "result": (rval, cval == STOP_ADDR),
+        "finished": (err == ""),
+        "errcode": err,
+    }
 
 
 if __name__ == "__main__":
@@ -45,4 +54,14 @@ if __name__ == "__main__":
             mu = create_m33_emu()
             load_firmware(elf_path, mu)
             res = run_verify_pin(elf_path, mu, PIN, lcount)
-            print(f"PIN: {PIN}, Result: {res[0]}, Finished: {res[1]}")
+            result = res["result"]
+            print(
+                f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
+            )
+
+    mu = create_m33_emu()
+    res = run_verify_pin(elf_path, mu, "44444444", lcount)
+    result = res["result"]
+    print(
+        f"PIN: {PIN}, Result: {result[0]}, Finished: {result[1]}, Error: {'None' if res['errcode'] == '' else res['errcode']}"
+    )
