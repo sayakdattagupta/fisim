@@ -31,8 +31,10 @@ def dissect_dict(d):
         return "no effect"
 
 
-def write_results(run_data):
+def write_results(run_data, output_path):
     fieldnames = [
+        "position",
+        "address",
         "ELF",
         "PIN",
         "rval",
@@ -43,15 +45,15 @@ def write_results(run_data):
         "error",
     ]
 
-    with open(
-        "results/scratch/nofault.csv", mode="w", newline="", encoding="utf-8"
-    ) as csvfile:
+    with open(output_path, mode="w", newline="", encoding="utf-8") as csvfile:
         writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
         writer.writeheader()
 
         for run in run_data:
             rval, cval, auth_val, tryc_val = run["result"]
             row = {
+                "position": run.get("position", ""),
+                "address": run.get("address", ""),
                 "ELF": run["ELF"],
                 "PIN": run["PIN"],
                 "rval": rval,
@@ -70,8 +72,10 @@ if __name__ == "__main__":
         sys.exit(1)
 
     runs = []
+    path = sys.argv[2]
+
     for elf_path in sys.argv[1:]:
         for pin in ("11223344", "deadbe00"):
             runs.append(complete_run(elf_path, pin))
 
-    write_results(runs)
+    write_results(runs, path)
