@@ -2,19 +2,18 @@ import sys
 import os
 import csv
 import subprocess
-from collections import Counter, defaultdict
-
-
-LABELS = ["bypass", "counter", "crash", "hang", "no effect"]
 
 
 def sort_key(item):
-    (elf, addr), _ = item
-    try:
-        numeric_addr = int(addr, 0) if addr else 0
-    except ValueError:
-        numeric_addr = 0
-    return (elf, numeric_addr, addr)
+    elf_path, addr = item[0]
+    if addr:
+        try:
+            num_addr = int(addr, 0)
+        except ValueError:
+            num_addr = 0
+    else:
+        num_addr = 0
+    return (elf_path, num_addr, addr)
 
 
 def addr_to_line(elf_path, address):
@@ -30,55 +29,123 @@ def addr_to_line(elf_path, address):
     func = lines[0].strip()
     loc = lines[1].strip()
     line_part = loc.rsplit(":", 1)[-1]
-    line_num = line_part.split()[0] if line_part else "?"
+    if line_part:
+        line_num = line_part.split()[0]
+    else:
+        line_num = "?"
     return func, line_num
 
 
-def format_campaign(csv_path, elf_path, pin):
-    stem = os.path.splitext(os.path.basename(csv_path))[0].lower()
+def format_pin(PIN):
+    pin_names = {
+        "11223344": "all bytes wrong",
+        "deadbe00": "last byte wrong",
+    }
+    return pin_names.get(PIN, PIN)
+
+
+def format_campaign(csv_path, elf_path, PIN):
+    filename = os.path.basename(csv_path)
+    stem = os.path.splitext(filename)[0].lower()
     if "skip" in stem:
         model = "Skip"
     elif "flip" in stem:
         model = "Flip"
     else:
-        model = os.path.basename(csv_path)
+        model = filename
 
     elf_name = os.path.splitext(os.path.basename(elf_path))[0]
-    opt = elf_name.split("_")[-1] if "_" in elf_name else elf_name
-    return f"{model}, {opt}, {pin}"
+    if "_" in elf_name:
+        opt = elf_name.split("_")[-1]
+    else:
+        opt = elf_name
+    if opt.startswith("O"):
+        opt = "-" + opt
+
+    return f"{model}, {opt}, {format_pin(PIN)}"
 
 
-def generate_report(csv_paths):
-    campaigns = defaultdict(Counter)
+def read_csv(path, campaigns, show_bypasses=False):
+    bypass_counts = {}
 
-    for path in csv_paths:
-        bypass_counts = Counter()
+    with open(path, mode="r", newline="", encoding="utf-8") as csvfile:
+        reader = csv.DictReader(csvfile)
+        for row in reader:
+            elf_path = row["ELF"]
+            PIN = row["PIN"]
+            label = row["label"]
 
-        with open(path, mode="r", newline="", encoding="utf-8") as csvfile:
-            reader = csv.DictReader(csvfile)
-            for row in reader:
-                campaigns[(path, row["ELF"], row["PIN"])][row["label"]] += 1
-                if row["label"] == "bypass":
-                    bypass_counts[(row["ELF"], row["address"])] += 1
+            key = (path, elf_path, PIN)
+            if key not in campaigns:
+                campaigns[key] = {}
+            campaigns[key][label] = campaigns[key].get(label, 0) + 1
 
+            if label == "bypass":
+                bkey = (elf_path, row["address"])
+                bypass_counts[bkey] = bypass_counts.get(bkey, 0) + 1
+
+    if show_bypasses:
         print(f"=== {path} ===")
-        for (elf, address), count in sorted(bypass_counts.items(), key=sort_key):
-            func, line_num = addr_to_line(elf, address)
-            print(f"{elf} | {address} | {func}:{line_num} | {count}")
+        for (elf_path, address), count in sorted(bypass_counts.items(), key=sort_key):
+            func, line_num = addr_to_line(elf_path, address)
+            print(f"{elf_path} | {address} | {func}:{line_num} | {count}")
         print()
 
-    header = ["Campaign"] + LABELS + ["Total", "Bypass %"]
+
+def get_summary(csv_paths, show_bypasses=False):
+    labels = [
+        "bypass",
+        "counter",
+        "crash",
+        "hang",
+        "no effect",
+    ]
+    campaigns = {}
+
+    for path in csv_paths:
+        read_csv(path, campaigns, show_bypasses=show_bypasses)
+
+    rows = []
+    for (path, elf_path, PIN), counts in sorted(campaigns.items()):
+        total = sum(counts.values())
+        pcts = {}
+        for lbl in labels:
+            if total:
+                pcts[lbl] = counts.get(lbl, 0) / total * 100
+            else:
+                pcts[lbl] = 0.0
+
+        rows.append(
+            {
+                "campaign": format_campaign(path, elf_path, PIN),
+                "counts": counts,
+                "pcts": pcts,
+                "total": total,
+            }
+        )
+
+    return rows
+
+
+def print_summary(rows):
+    labels = [
+        "bypass",
+        "counter",
+        "crash",
+        "hang",
+        "no effect",
+    ]
+
+    header = ["Campaign"] + labels + ["Total", "Bypass %"]
     print("\t".join(header))
 
-    for (path, elf, pin), label_counts in sorted(campaigns.items()):
-        total = sum(label_counts.values())
-        bypass_pct = (label_counts["bypass"] / total * 100) if total else 0.0
-        name = format_campaign(path, elf, pin)
-        row = (
-            [name]
-            + [str(label_counts[lbl]) for lbl in LABELS]
-            + [str(total), f"{bypass_pct:.1f}"]
-        )
+    for item in rows:
+        counts = item["counts"]
+        row = [item["campaign"]]
+        for lbl in labels:
+            row.append(str(counts.get(lbl, 0)))
+        row.append(str(item["total"]))
+        row.append(f"{item['pcts']['bypass']:.1f}")
         print("\t".join(row))
 
 
@@ -87,4 +154,5 @@ if __name__ == "__main__":
         print(f"Usage: python {sys.argv[0]} <csv_path> [csv_path2 ...]")
         sys.exit(1)
 
-    generate_report(sys.argv[1:])
+    rows = get_summary(sys.argv[1:], show_bypasses=True)
+    print_summary(rows)
