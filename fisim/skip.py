@@ -28,7 +28,7 @@ if __name__ == "__main__":
 
     elfp = sys.argv[1:]
     rundict = []
-    for PIN in ["11223344"]:
+    for PIN in ["11223344", "deadbe00"]:
         for elf_path in elfp:
             print(f"=== {elf_path} (PIN: {PIN}) ===")
 
