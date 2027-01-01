@@ -1,0 +1,1569 @@
+position,address,register,bit,ELF,PIN,rval,finished,auth_val,tryc_val,label,error
+1,0x1000004e,r7,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+1,0x1000004e,r7,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+2,0x10000050,r3,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+2,0x10000050,r3,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x10000052,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+3,0x10000052,r2,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+5,0x10000056,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+5,0x10000056,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+5,0x10000056,r3,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+5,0x10000056,r3,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+6,0x10000058,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+6,0x10000058,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+9,0x10000062,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,2,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+9,0x10000062,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+9,0x10000062,r2,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+10,0x10000064,r1,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x10000064,r1,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+11,0x10000066,r0,20,build/verifypin_v0_O0.elf,11223344,537919492,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,21,build/verifypin_v0_O0.elf,11223344,538968068,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,22,build/verifypin_v0_O0.elf,11223344,541065220,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,23,build/verifypin_v0_O0.elf,11223344,545259524,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,24,build/verifypin_v0_O0.elf,11223344,553648132,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,25,build/verifypin_v0_O0.elf,11223344,570425348,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,26,build/verifypin_v0_O0.elf,11223344,603979780,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,27,build/verifypin_v0_O0.elf,11223344,671088644,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,28,build/verifypin_v0_O0.elf,11223344,805306372,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,29,build/verifypin_v0_O0.elf,11223344,4,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,30,build/verifypin_v0_O0.elf,11223344,1610612740,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+11,0x10000066,r0,31,build/verifypin_v0_O0.elf,11223344,2684354564,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+12,0x10000068,lr,0,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+12,0x10000068,lr,2,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+12,0x10000068,lr,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+12,0x10000068,lr,4,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+12,0x10000068,lr,5,build/verifypin_v0_O0.elf,11223344,0,True,0,0,counter,
+12,0x10000068,lr,6,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+12,0x10000068,lr,7,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,8,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,9,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,10,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,11,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,12,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,13,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,14,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,15,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,16,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,17,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,18,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,19,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+12,0x10000068,lr,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+12,0x10000068,lr,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Unhandled CPU exception (UC_ERR_EXCEPTION)
+12,0x10000068,lr,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,0,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+15,0x10000004,r7,1,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+15,0x10000004,r7,2,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+15,0x10000004,r7,3,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+15,0x10000004,r7,4,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,5,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,6,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,7,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,8,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,9,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,10,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,11,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,12,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,13,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,14,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,15,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,16,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,17,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,18,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,19,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+15,0x10000004,r7,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+15,0x10000004,r7,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+19,0x1000000c,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+19,0x1000000c,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+19,0x1000000c,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+21,0x10000010,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+21,0x10000010,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+23,0x10000014,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+23,0x10000014,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+23,0x10000014,r3,2,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,3,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,4,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,5,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,6,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,7,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,8,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,9,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,10,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,11,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,12,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,13,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,14,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,15,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,16,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,17,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,18,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,19,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,20,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,21,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,22,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,23,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,24,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,25,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,26,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,27,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,28,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,29,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,30,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+23,0x10000014,r3,31,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+26,0x10000038,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+26,0x10000038,r2,2,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,3,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,4,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,5,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,6,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,7,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,8,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,9,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,10,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,11,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,12,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,13,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,14,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,15,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,16,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,17,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,18,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,19,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,20,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,21,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,22,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,23,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,24,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,25,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,26,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,27,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,28,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,29,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,30,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+26,0x10000038,r2,31,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+27,0x1000003a,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,2,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+27,0x1000003a,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+27,0x1000003a,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+30,0x1000001a,r2,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+30,0x1000001a,r2,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+31,0x1000001c,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+31,0x1000001c,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+32,0x1000001e,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+32,0x1000001e,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+33,0x10000020,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+33,0x10000020,r2,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+34,0x10000022,r1,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+34,0x10000022,r1,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+35,0x10000024,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+35,0x10000024,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+36,0x10000026,r3,20,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,21,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,22,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,23,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,24,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,25,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,26,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,27,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,28,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,29,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,30,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+36,0x10000026,r3,31,build/verifypin_v0_O0.elf,11223344,536870916,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+37,0x10000028,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+37,0x10000028,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,0,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+40,0x1000002e,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+40,0x1000002e,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,0,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+42,0x10000042,r0,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+42,0x10000042,r0,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+43,0x10000044,r7,0,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,1,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,2,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,3,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,4,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,5,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid instruction (UC_ERR_INSN_INVALID)
+43,0x10000044,r7,6,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,7,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,8,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,9,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,10,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,11,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,12,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,13,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,14,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,15,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,16,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,17,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,18,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,19,build/verifypin_v0_O0.elf,11223344,0,False,0,2,crash,Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)
+43,0x10000044,r7,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+43,0x10000044,r7,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+45,0x10000048,r7,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+45,0x10000048,r7,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,0,build/verifypin_v0_O0.elf,11223344,1,True,1,3,bypass,
+47,0x1000006c,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+47,0x1000006c,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,2,no effect,
+50,0x10000082,r3,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+50,0x10000082,r3,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+51,0x10000084,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,1,2,bypass,
+51,0x10000084,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,2,2,bypass,
+51,0x10000084,r2,2,build/verifypin_v0_O0.elf,11223344,0,True,4,2,bypass,
+51,0x10000084,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,8,2,bypass,
+51,0x10000084,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,16,2,bypass,
+51,0x10000084,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,32,2,bypass,
+51,0x10000084,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,64,2,bypass,
+51,0x10000084,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,128,2,bypass,
+51,0x10000084,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,256,2,bypass,
+51,0x10000084,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,512,2,bypass,
+51,0x10000084,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,1024,2,bypass,
+51,0x10000084,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,2048,2,bypass,
+51,0x10000084,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,4096,2,bypass,
+51,0x10000084,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,8192,2,bypass,
+51,0x10000084,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,16384,2,bypass,
+51,0x10000084,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,32768,2,bypass,
+51,0x10000084,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,65536,2,bypass,
+51,0x10000084,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,131072,2,bypass,
+51,0x10000084,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,262144,2,bypass,
+51,0x10000084,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,524288,2,bypass,
+51,0x10000084,r2,20,build/verifypin_v0_O0.elf,11223344,0,True,1048576,2,bypass,
+51,0x10000084,r2,21,build/verifypin_v0_O0.elf,11223344,0,True,2097152,2,bypass,
+51,0x10000084,r2,22,build/verifypin_v0_O0.elf,11223344,0,True,4194304,2,bypass,
+51,0x10000084,r2,23,build/verifypin_v0_O0.elf,11223344,0,True,8388608,2,bypass,
+51,0x10000084,r2,24,build/verifypin_v0_O0.elf,11223344,0,True,16777216,2,bypass,
+51,0x10000084,r2,25,build/verifypin_v0_O0.elf,11223344,0,True,33554432,2,bypass,
+51,0x10000084,r2,26,build/verifypin_v0_O0.elf,11223344,0,True,67108864,2,bypass,
+51,0x10000084,r2,27,build/verifypin_v0_O0.elf,11223344,0,True,134217728,2,bypass,
+51,0x10000084,r2,28,build/verifypin_v0_O0.elf,11223344,0,True,268435456,2,bypass,
+51,0x10000084,r2,29,build/verifypin_v0_O0.elf,11223344,0,True,536870912,2,bypass,
+51,0x10000084,r2,30,build/verifypin_v0_O0.elf,11223344,0,True,1073741824,2,bypass,
+51,0x10000084,r2,31,build/verifypin_v0_O0.elf,11223344,0,True,-2147483648,2,bypass,
+53,0x10000088,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,-570425345,counter,
+53,0x10000088,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,-1377959937,counter,
+53,0x10000088,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,-272716323,counter,
+53,0x10000088,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,1144201744,counter,
+53,0x10000088,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,-1,counter,
+53,0x10000088,r3,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+53,0x10000088,r3,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+54,0x1000008a,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,1,counter,
+54,0x1000008a,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,0,counter,
+54,0x1000008a,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,6,counter,
+54,0x1000008a,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,10,counter,
+54,0x1000008a,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,18,counter,
+54,0x1000008a,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,34,counter,
+54,0x1000008a,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,66,counter,
+54,0x1000008a,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,130,counter,
+54,0x1000008a,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,258,counter,
+54,0x1000008a,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,514,counter,
+54,0x1000008a,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,1026,counter,
+54,0x1000008a,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2050,counter,
+54,0x1000008a,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,4098,counter,
+54,0x1000008a,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,8194,counter,
+54,0x1000008a,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,16386,counter,
+54,0x1000008a,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,32770,counter,
+54,0x1000008a,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,65538,counter,
+54,0x1000008a,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,131074,counter,
+54,0x1000008a,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,262146,counter,
+54,0x1000008a,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,524290,counter,
+54,0x1000008a,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,1048578,counter,
+54,0x1000008a,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2097154,counter,
+54,0x1000008a,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,4194306,counter,
+54,0x1000008a,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,8388610,counter,
+54,0x1000008a,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,16777218,counter,
+54,0x1000008a,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,33554434,counter,
+54,0x1000008a,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,67108866,counter,
+54,0x1000008a,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,134217730,counter,
+54,0x1000008a,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,268435458,counter,
+54,0x1000008a,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,536870914,counter,
+54,0x1000008a,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,1073741826,counter,
+54,0x1000008a,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,-2147483646,counter,
+55,0x1000008c,r3,0,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+55,0x1000008c,r3,1,build/verifypin_v0_O0.elf,11223344,0,True,0,0,counter,
+55,0x1000008c,r3,2,build/verifypin_v0_O0.elf,11223344,0,True,0,6,counter,
+55,0x1000008c,r3,3,build/verifypin_v0_O0.elf,11223344,0,True,0,10,counter,
+55,0x1000008c,r3,4,build/verifypin_v0_O0.elf,11223344,0,True,0,18,counter,
+55,0x1000008c,r3,5,build/verifypin_v0_O0.elf,11223344,0,True,0,34,counter,
+55,0x1000008c,r3,6,build/verifypin_v0_O0.elf,11223344,0,True,0,66,counter,
+55,0x1000008c,r3,7,build/verifypin_v0_O0.elf,11223344,0,True,0,130,counter,
+55,0x1000008c,r3,8,build/verifypin_v0_O0.elf,11223344,0,True,0,258,counter,
+55,0x1000008c,r3,9,build/verifypin_v0_O0.elf,11223344,0,True,0,514,counter,
+55,0x1000008c,r3,10,build/verifypin_v0_O0.elf,11223344,0,True,0,1026,counter,
+55,0x1000008c,r3,11,build/verifypin_v0_O0.elf,11223344,0,True,0,2050,counter,
+55,0x1000008c,r3,12,build/verifypin_v0_O0.elf,11223344,0,True,0,4098,counter,
+55,0x1000008c,r3,13,build/verifypin_v0_O0.elf,11223344,0,True,0,8194,counter,
+55,0x1000008c,r3,14,build/verifypin_v0_O0.elf,11223344,0,True,0,16386,counter,
+55,0x1000008c,r3,15,build/verifypin_v0_O0.elf,11223344,0,True,0,32770,counter,
+55,0x1000008c,r3,16,build/verifypin_v0_O0.elf,11223344,0,True,0,65538,counter,
+55,0x1000008c,r3,17,build/verifypin_v0_O0.elf,11223344,0,True,0,131074,counter,
+55,0x1000008c,r3,18,build/verifypin_v0_O0.elf,11223344,0,True,0,262146,counter,
+55,0x1000008c,r3,19,build/verifypin_v0_O0.elf,11223344,0,True,0,524290,counter,
+55,0x1000008c,r3,20,build/verifypin_v0_O0.elf,11223344,0,True,0,1048578,counter,
+55,0x1000008c,r3,21,build/verifypin_v0_O0.elf,11223344,0,True,0,2097154,counter,
+55,0x1000008c,r3,22,build/verifypin_v0_O0.elf,11223344,0,True,0,4194306,counter,
+55,0x1000008c,r3,23,build/verifypin_v0_O0.elf,11223344,0,True,0,8388610,counter,
+55,0x1000008c,r3,24,build/verifypin_v0_O0.elf,11223344,0,True,0,16777218,counter,
+55,0x1000008c,r3,25,build/verifypin_v0_O0.elf,11223344,0,True,0,33554434,counter,
+55,0x1000008c,r3,26,build/verifypin_v0_O0.elf,11223344,0,True,0,67108866,counter,
+55,0x1000008c,r3,27,build/verifypin_v0_O0.elf,11223344,0,True,0,134217730,counter,
+55,0x1000008c,r3,28,build/verifypin_v0_O0.elf,11223344,0,True,0,268435458,counter,
+55,0x1000008c,r3,29,build/verifypin_v0_O0.elf,11223344,0,True,0,536870914,counter,
+55,0x1000008c,r3,30,build/verifypin_v0_O0.elf,11223344,0,True,0,1073741826,counter,
+55,0x1000008c,r3,31,build/verifypin_v0_O0.elf,11223344,0,True,0,-2147483646,counter,
+56,0x1000008e,r2,0,build/verifypin_v0_O0.elf,11223344,0,True,0,515,counter,
+56,0x1000008e,r2,1,build/verifypin_v0_O0.elf,11223344,0,True,0,131075,counter,
+56,0x1000008e,r2,2,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,3,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,4,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,5,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,6,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,7,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,8,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,9,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,10,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,11,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,12,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,13,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,14,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,15,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,16,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,17,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,18,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,19,build/verifypin_v0_O0.elf,11223344,0,True,0,3,counter,
+56,0x1000008e,r2,20,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,21,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,22,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,23,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,24,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,25,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,26,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,27,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,28,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,29,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,30,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+56,0x1000008e,r2,31,build/verifypin_v0_O0.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+58,0x10000092,r3,0,build/verifypin_v0_O0.elf,11223344,1,True,0,2,bypass,
+58,0x10000092,r3,1,build/verifypin_v0_O0.elf,11223344,2,True,0,2,bypass,
+58,0x10000092,r3,2,build/verifypin_v0_O0.elf,11223344,4,True,0,2,bypass,
+58,0x10000092,r3,3,build/verifypin_v0_O0.elf,11223344,8,True,0,2,bypass,
+58,0x10000092,r3,4,build/verifypin_v0_O0.elf,11223344,16,True,0,2,bypass,
+58,0x10000092,r3,5,build/verifypin_v0_O0.elf,11223344,32,True,0,2,bypass,
+58,0x10000092,r3,6,build/verifypin_v0_O0.elf,11223344,64,True,0,2,bypass,
+58,0x10000092,r3,7,build/verifypin_v0_O0.elf,11223344,128,True,0,2,bypass,
+58,0x10000092,r3,8,build/verifypin_v0_O0.elf,11223344,256,True,0,2,bypass,
+58,0x10000092,r3,9,build/verifypin_v0_O0.elf,11223344,512,True,0,2,bypass,
+58,0x10000092,r3,10,build/verifypin_v0_O0.elf,11223344,1024,True,0,2,bypass,
+58,0x10000092,r3,11,build/verifypin_v0_O0.elf,11223344,2048,True,0,2,bypass,
+58,0x10000092,r3,12,build/verifypin_v0_O0.elf,11223344,4096,True,0,2,bypass,
+58,0x10000092,r3,13,build/verifypin_v0_O0.elf,11223344,8192,True,0,2,bypass,
+58,0x10000092,r3,14,build/verifypin_v0_O0.elf,11223344,16384,True,0,2,bypass,
+58,0x10000092,r3,15,build/verifypin_v0_O0.elf,11223344,32768,True,0,2,bypass,
+58,0x10000092,r3,16,build/verifypin_v0_O0.elf,11223344,65536,True,0,2,bypass,
+58,0x10000092,r3,17,build/verifypin_v0_O0.elf,11223344,131072,True,0,2,bypass,
+58,0x10000092,r3,18,build/verifypin_v0_O0.elf,11223344,262144,True,0,2,bypass,
+58,0x10000092,r3,19,build/verifypin_v0_O0.elf,11223344,524288,True,0,2,bypass,
+58,0x10000092,r3,20,build/verifypin_v0_O0.elf,11223344,1048576,True,0,2,bypass,
+58,0x10000092,r3,21,build/verifypin_v0_O0.elf,11223344,2097152,True,0,2,bypass,
+58,0x10000092,r3,22,build/verifypin_v0_O0.elf,11223344,4194304,True,0,2,bypass,
+58,0x10000092,r3,23,build/verifypin_v0_O0.elf,11223344,8388608,True,0,2,bypass,
+58,0x10000092,r3,24,build/verifypin_v0_O0.elf,11223344,16777216,True,0,2,bypass,
+58,0x10000092,r3,25,build/verifypin_v0_O0.elf,11223344,33554432,True,0,2,bypass,
+58,0x10000092,r3,26,build/verifypin_v0_O0.elf,11223344,67108864,True,0,2,bypass,
+58,0x10000092,r3,27,build/verifypin_v0_O0.elf,11223344,134217728,True,0,2,bypass,
+58,0x10000092,r3,28,build/verifypin_v0_O0.elf,11223344,268435456,True,0,2,bypass,
+58,0x10000092,r3,29,build/verifypin_v0_O0.elf,11223344,536870912,True,0,2,bypass,
+58,0x10000092,r3,30,build/verifypin_v0_O0.elf,11223344,1073741824,True,0,2,bypass,
+58,0x10000092,r3,31,build/verifypin_v0_O0.elf,11223344,2147483648,True,0,2,bypass,
+59,0x10000094,r0,0,build/verifypin_v0_O0.elf,11223344,1,True,0,2,bypass,
+59,0x10000094,r0,1,build/verifypin_v0_O0.elf,11223344,2,True,0,2,bypass,
+59,0x10000094,r0,2,build/verifypin_v0_O0.elf,11223344,4,True,0,2,bypass,
+59,0x10000094,r0,3,build/verifypin_v0_O0.elf,11223344,8,True,0,2,bypass,
+59,0x10000094,r0,4,build/verifypin_v0_O0.elf,11223344,16,True,0,2,bypass,
+59,0x10000094,r0,5,build/verifypin_v0_O0.elf,11223344,32,True,0,2,bypass,
+59,0x10000094,r0,6,build/verifypin_v0_O0.elf,11223344,64,True,0,2,bypass,
+59,0x10000094,r0,7,build/verifypin_v0_O0.elf,11223344,128,True,0,2,bypass,
+59,0x10000094,r0,8,build/verifypin_v0_O0.elf,11223344,256,True,0,2,bypass,
+59,0x10000094,r0,9,build/verifypin_v0_O0.elf,11223344,512,True,0,2,bypass,
+59,0x10000094,r0,10,build/verifypin_v0_O0.elf,11223344,1024,True,0,2,bypass,
+59,0x10000094,r0,11,build/verifypin_v0_O0.elf,11223344,2048,True,0,2,bypass,
+59,0x10000094,r0,12,build/verifypin_v0_O0.elf,11223344,4096,True,0,2,bypass,
+59,0x10000094,r0,13,build/verifypin_v0_O0.elf,11223344,8192,True,0,2,bypass,
+59,0x10000094,r0,14,build/verifypin_v0_O0.elf,11223344,16384,True,0,2,bypass,
+59,0x10000094,r0,15,build/verifypin_v0_O0.elf,11223344,32768,True,0,2,bypass,
+59,0x10000094,r0,16,build/verifypin_v0_O0.elf,11223344,65536,True,0,2,bypass,
+59,0x10000094,r0,17,build/verifypin_v0_O0.elf,11223344,131072,True,0,2,bypass,
+59,0x10000094,r0,18,build/verifypin_v0_O0.elf,11223344,262144,True,0,2,bypass,
+59,0x10000094,r0,19,build/verifypin_v0_O0.elf,11223344,524288,True,0,2,bypass,
+59,0x10000094,r0,20,build/verifypin_v0_O0.elf,11223344,1048576,True,0,2,bypass,
+59,0x10000094,r0,21,build/verifypin_v0_O0.elf,11223344,2097152,True,0,2,bypass,
+59,0x10000094,r0,22,build/verifypin_v0_O0.elf,11223344,4194304,True,0,2,bypass,
+59,0x10000094,r0,23,build/verifypin_v0_O0.elf,11223344,8388608,True,0,2,bypass,
+59,0x10000094,r0,24,build/verifypin_v0_O0.elf,11223344,16777216,True,0,2,bypass,
+59,0x10000094,r0,25,build/verifypin_v0_O0.elf,11223344,33554432,True,0,2,bypass,
+59,0x10000094,r0,26,build/verifypin_v0_O0.elf,11223344,67108864,True,0,2,bypass,
+59,0x10000094,r0,27,build/verifypin_v0_O0.elf,11223344,134217728,True,0,2,bypass,
+59,0x10000094,r0,28,build/verifypin_v0_O0.elf,11223344,268435456,True,0,2,bypass,
+59,0x10000094,r0,29,build/verifypin_v0_O0.elf,11223344,536870912,True,0,2,bypass,
+59,0x10000094,r0,30,build/verifypin_v0_O0.elf,11223344,1073741824,True,0,2,bypass,
+59,0x10000094,r0,31,build/verifypin_v0_O0.elf,11223344,2147483648,True,0,2,bypass,
+0,0x10000024,r3,0,build/verifypin_v0_O2.elf,11223344,0,True,1,2,bypass,
+0,0x10000024,r3,1,build/verifypin_v0_O2.elf,11223344,0,True,2,2,bypass,
+0,0x10000024,r3,2,build/verifypin_v0_O2.elf,11223344,0,True,4,3,bypass,
+0,0x10000024,r3,3,build/verifypin_v0_O2.elf,11223344,0,True,8,3,bypass,
+0,0x10000024,r3,4,build/verifypin_v0_O2.elf,11223344,0,True,16,3,bypass,
+0,0x10000024,r3,5,build/verifypin_v0_O2.elf,11223344,0,True,32,3,bypass,
+0,0x10000024,r3,6,build/verifypin_v0_O2.elf,11223344,0,True,64,3,bypass,
+0,0x10000024,r3,7,build/verifypin_v0_O2.elf,11223344,0,True,128,3,bypass,
+0,0x10000024,r3,8,build/verifypin_v0_O2.elf,11223344,0,True,256,3,bypass,
+0,0x10000024,r3,9,build/verifypin_v0_O2.elf,11223344,0,True,512,3,bypass,
+0,0x10000024,r3,10,build/verifypin_v0_O2.elf,11223344,0,True,1024,3,bypass,
+0,0x10000024,r3,11,build/verifypin_v0_O2.elf,11223344,0,True,2048,3,bypass,
+0,0x10000024,r3,12,build/verifypin_v0_O2.elf,11223344,0,True,4096,3,bypass,
+0,0x10000024,r3,13,build/verifypin_v0_O2.elf,11223344,0,True,8192,3,bypass,
+0,0x10000024,r3,14,build/verifypin_v0_O2.elf,11223344,0,True,16384,3,bypass,
+0,0x10000024,r3,15,build/verifypin_v0_O2.elf,11223344,0,True,32768,3,bypass,
+0,0x10000024,r3,16,build/verifypin_v0_O2.elf,11223344,0,True,65536,3,bypass,
+0,0x10000024,r3,17,build/verifypin_v0_O2.elf,11223344,0,True,131072,3,bypass,
+0,0x10000024,r3,18,build/verifypin_v0_O2.elf,11223344,0,True,262144,3,bypass,
+0,0x10000024,r3,19,build/verifypin_v0_O2.elf,11223344,0,True,524288,3,bypass,
+0,0x10000024,r3,20,build/verifypin_v0_O2.elf,11223344,0,True,1048576,3,bypass,
+0,0x10000024,r3,21,build/verifypin_v0_O2.elf,11223344,0,True,2097152,3,bypass,
+0,0x10000024,r3,22,build/verifypin_v0_O2.elf,11223344,0,True,4194304,3,bypass,
+0,0x10000024,r3,23,build/verifypin_v0_O2.elf,11223344,0,True,8388608,3,bypass,
+0,0x10000024,r3,24,build/verifypin_v0_O2.elf,11223344,0,True,16777216,3,bypass,
+0,0x10000024,r3,25,build/verifypin_v0_O2.elf,11223344,0,True,33554432,3,bypass,
+0,0x10000024,r3,26,build/verifypin_v0_O2.elf,11223344,0,True,67108864,3,bypass,
+0,0x10000024,r3,27,build/verifypin_v0_O2.elf,11223344,0,True,134217728,3,bypass,
+0,0x10000024,r3,28,build/verifypin_v0_O2.elf,11223344,0,True,268435456,3,bypass,
+0,0x10000024,r3,29,build/verifypin_v0_O2.elf,11223344,0,True,536870912,3,bypass,
+0,0x10000024,r3,30,build/verifypin_v0_O2.elf,11223344,0,True,1073741824,3,bypass,
+0,0x10000024,r3,31,build/verifypin_v0_O2.elf,11223344,0,True,-2147483648,2,bypass,
+2,0x10000028,lr,0,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,1,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,2,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,3,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,4,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,5,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,6,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,7,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,8,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,9,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,10,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,11,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,12,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,13,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,14,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,15,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,16,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,17,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,18,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,19,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+2,0x10000028,lr,20,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,21,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,22,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,23,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,24,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,25,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,26,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,27,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,28,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,29,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,30,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+2,0x10000028,lr,31,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+3,0x1000002c,r5,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,3,build/verifypin_v0_O2.elf,11223344,1,True,0,3,bypass,
+3,0x1000002c,r5,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+3,0x1000002c,r5,20,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,21,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,22,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,23,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,24,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,25,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,26,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,27,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,28,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,29,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,30,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+3,0x1000002c,r5,31,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory write (UC_ERR_WRITE_UNMAPPED)
+4,0x1000002e,r4,0,build/verifypin_v0_O2.elf,11223344,0,True,0,1,counter,
+4,0x1000002e,r4,1,build/verifypin_v0_O2.elf,11223344,0,True,0,0,counter,
+4,0x1000002e,r4,2,build/verifypin_v0_O2.elf,11223344,0,True,0,6,counter,
+4,0x1000002e,r4,3,build/verifypin_v0_O2.elf,11223344,0,True,0,10,counter,
+4,0x1000002e,r4,4,build/verifypin_v0_O2.elf,11223344,0,True,0,18,counter,
+4,0x1000002e,r4,5,build/verifypin_v0_O2.elf,11223344,0,True,0,34,counter,
+4,0x1000002e,r4,6,build/verifypin_v0_O2.elf,11223344,0,True,0,66,counter,
+4,0x1000002e,r4,7,build/verifypin_v0_O2.elf,11223344,0,True,0,130,counter,
+4,0x1000002e,r4,8,build/verifypin_v0_O2.elf,11223344,0,True,0,258,counter,
+4,0x1000002e,r4,9,build/verifypin_v0_O2.elf,11223344,0,True,0,514,counter,
+4,0x1000002e,r4,10,build/verifypin_v0_O2.elf,11223344,0,True,0,1026,counter,
+4,0x1000002e,r4,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2050,counter,
+4,0x1000002e,r4,12,build/verifypin_v0_O2.elf,11223344,0,True,0,4098,counter,
+4,0x1000002e,r4,13,build/verifypin_v0_O2.elf,11223344,0,True,0,8194,counter,
+4,0x1000002e,r4,14,build/verifypin_v0_O2.elf,11223344,0,True,0,16386,counter,
+4,0x1000002e,r4,15,build/verifypin_v0_O2.elf,11223344,0,True,0,32770,counter,
+4,0x1000002e,r4,16,build/verifypin_v0_O2.elf,11223344,0,True,0,65538,counter,
+4,0x1000002e,r4,17,build/verifypin_v0_O2.elf,11223344,0,True,0,131074,counter,
+4,0x1000002e,r4,18,build/verifypin_v0_O2.elf,11223344,0,True,0,262146,counter,
+4,0x1000002e,r4,19,build/verifypin_v0_O2.elf,11223344,0,True,0,524290,counter,
+4,0x1000002e,r4,20,build/verifypin_v0_O2.elf,11223344,0,True,0,1048578,counter,
+4,0x1000002e,r4,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2097154,counter,
+4,0x1000002e,r4,22,build/verifypin_v0_O2.elf,11223344,0,True,0,4194306,counter,
+4,0x1000002e,r4,23,build/verifypin_v0_O2.elf,11223344,0,True,0,8388610,counter,
+4,0x1000002e,r4,24,build/verifypin_v0_O2.elf,11223344,0,True,0,16777218,counter,
+4,0x1000002e,r4,25,build/verifypin_v0_O2.elf,11223344,0,True,0,33554434,counter,
+4,0x1000002e,r4,26,build/verifypin_v0_O2.elf,11223344,0,True,0,67108866,counter,
+4,0x1000002e,r4,27,build/verifypin_v0_O2.elf,11223344,0,True,0,134217730,counter,
+4,0x1000002e,r4,28,build/verifypin_v0_O2.elf,11223344,0,True,0,268435458,counter,
+4,0x1000002e,r4,29,build/verifypin_v0_O2.elf,11223344,0,True,0,536870914,counter,
+4,0x1000002e,r4,30,build/verifypin_v0_O2.elf,11223344,0,True,0,1073741826,counter,
+4,0x1000002e,r4,31,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+8,0x10000038,r3,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,3,build/verifypin_v0_O2.elf,11223344,0,False,0,3,hang,
+8,0x10000038,r3,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+8,0x10000038,r3,20,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,21,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,22,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,23,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,24,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,25,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,26,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,27,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,28,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,29,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,30,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+8,0x10000038,r3,31,build/verifypin_v0_O2.elf,11223344,0,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,3,build/verifypin_v0_O2.elf,11223344,1,True,1,3,bypass,
+9,0x1000003c,r2,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+9,0x1000003c,r2,20,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,21,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,22,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,23,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,24,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,25,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,26,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,27,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,28,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,29,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,30,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+9,0x1000003c,r2,31,build/verifypin_v0_O2.elf,11223344,222,False,0,3,crash,Invalid memory read (UC_ERR_READ_UNMAPPED)
+10,0x1000003e,ip,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,3,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,20,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,22,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,23,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,24,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,25,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,26,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,27,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,28,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,29,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,30,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+10,0x1000003e,ip,31,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,3,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,20,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,22,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,23,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,24,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,25,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,26,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,27,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,28,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,29,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,30,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+11,0x10000042,r0,31,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,3,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,20,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,22,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,23,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,24,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,25,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,26,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,27,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,28,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,29,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,30,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+12,0x10000044,r1,31,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,3,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,20,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,22,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,23,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,24,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,25,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,26,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,27,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,28,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,29,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,30,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+13,0x10000046,r3,31,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,0,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,1,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,2,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,3,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,4,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,5,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,6,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,7,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,8,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,9,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,10,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,12,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,13,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,14,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,15,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,16,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,17,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,18,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,19,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,20,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,22,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,23,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,24,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,25,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,26,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,27,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,28,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,29,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,30,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+15,0x1000004a,r2,31,build/verifypin_v0_O2.elf,11223344,0,True,0,2,no effect,
+17,0x10000062,r4,0,build/verifypin_v0_O2.elf,11223344,0,True,0,3,counter,
+17,0x10000062,r4,1,build/verifypin_v0_O2.elf,11223344,0,True,0,0,counter,
+17,0x10000062,r4,2,build/verifypin_v0_O2.elf,11223344,0,True,0,6,counter,
+17,0x10000062,r4,3,build/verifypin_v0_O2.elf,11223344,0,True,0,10,counter,
+17,0x10000062,r4,4,build/verifypin_v0_O2.elf,11223344,0,True,0,18,counter,
+17,0x10000062,r4,5,build/verifypin_v0_O2.elf,11223344,0,True,0,34,counter,
+17,0x10000062,r4,6,build/verifypin_v0_O2.elf,11223344,0,True,0,66,counter,
+17,0x10000062,r4,7,build/verifypin_v0_O2.elf,11223344,0,True,0,130,counter,
+17,0x10000062,r4,8,build/verifypin_v0_O2.elf,11223344,0,True,0,258,counter,
+17,0x10000062,r4,9,build/verifypin_v0_O2.elf,11223344,0,True,0,514,counter,
+17,0x10000062,r4,10,build/verifypin_v0_O2.elf,11223344,0,True,0,1026,counter,
+17,0x10000062,r4,11,build/verifypin_v0_O2.elf,11223344,0,True,0,2050,counter,
+17,0x10000062,r4,12,build/verifypin_v0_O2.elf,11223344,0,True,0,4098,counter,
+17,0x10000062,r4,13,build/verifypin_v0_O2.elf,11223344,0,True,0,8194,counter,
+17,0x10000062,r4,14,build/verifypin_v0_O2.elf,11223344,0,True,0,16386,counter,
+17,0x10000062,r4,15,build/verifypin_v0_O2.elf,11223344,0,True,0,32770,counter,
+17,0x10000062,r4,16,build/verifypin_v0_O2.elf,11223344,0,True,0,65538,counter,
+17,0x10000062,r4,17,build/verifypin_v0_O2.elf,11223344,0,True,0,131074,counter,
+17,0x10000062,r4,18,build/verifypin_v0_O2.elf,11223344,0,True,0,262146,counter,
+17,0x10000062,r4,19,build/verifypin_v0_O2.elf,11223344,0,True,0,524290,counter,
+17,0x10000062,r4,20,build/verifypin_v0_O2.elf,11223344,0,True,0,1048578,counter,
+17,0x10000062,r4,21,build/verifypin_v0_O2.elf,11223344,0,True,0,2097154,counter,
+17,0x10000062,r4,22,build/verifypin_v0_O2.elf,11223344,0,True,0,4194306,counter,
+17,0x10000062,r4,23,build/verifypin_v0_O2.elf,11223344,0,True,0,8388610,counter,
+17,0x10000062,r4,24,build/verifypin_v0_O2.elf,11223344,0,True,0,16777218,counter,
+17,0x10000062,r4,25,build/verifypin_v0_O2.elf,11223344,0,True,0,33554434,counter,
+17,0x10000062,r4,26,build/verifypin_v0_O2.elf,11223344,0,True,0,67108866,counter,
+17,0x10000062,r4,27,build/verifypin_v0_O2.elf,11223344,0,True,0,134217730,counter,
+17,0x10000062,r4,28,build/verifypin_v0_O2.elf,11223344,0,True,0,268435458,counter,
+17,0x10000062,r4,29,build/verifypin_v0_O2.elf,11223344,0,True,0,536870914,counter,
+17,0x10000062,r4,30,build/verifypin_v0_O2.elf,11223344,0,True,0,1073741826,counter,
+17,0x10000062,r4,31,build/verifypin_v0_O2.elf,11223344,0,True,0,-2147483646,counter,
+19,0x10000068,r0,0,build/verifypin_v0_O2.elf,11223344,1,True,0,2,bypass,
+19,0x10000068,r0,1,build/verifypin_v0_O2.elf,11223344,2,True,0,2,bypass,
+19,0x10000068,r0,2,build/verifypin_v0_O2.elf,11223344,4,True,0,2,bypass,
+19,0x10000068,r0,3,build/verifypin_v0_O2.elf,11223344,8,True,0,2,bypass,
+19,0x10000068,r0,4,build/verifypin_v0_O2.elf,11223344,16,True,0,2,bypass,
+19,0x10000068,r0,5,build/verifypin_v0_O2.elf,11223344,32,True,0,2,bypass,
+19,0x10000068,r0,6,build/verifypin_v0_O2.elf,11223344,64,True,0,2,bypass,
+19,0x10000068,r0,7,build/verifypin_v0_O2.elf,11223344,128,True,0,2,bypass,
+19,0x10000068,r0,8,build/verifypin_v0_O2.elf,11223344,256,True,0,2,bypass,
+19,0x10000068,r0,9,build/verifypin_v0_O2.elf,11223344,512,True,0,2,bypass,
+19,0x10000068,r0,10,build/verifypin_v0_O2.elf,11223344,1024,True,0,2,bypass,
+19,0x10000068,r0,11,build/verifypin_v0_O2.elf,11223344,2048,True,0,2,bypass,
+19,0x10000068,r0,12,build/verifypin_v0_O2.elf,11223344,4096,True,0,2,bypass,
+19,0x10000068,r0,13,build/verifypin_v0_O2.elf,11223344,8192,True,0,2,bypass,
+19,0x10000068,r0,14,build/verifypin_v0_O2.elf,11223344,16384,True,0,2,bypass,
+19,0x10000068,r0,15,build/verifypin_v0_O2.elf,11223344,32768,True,0,2,bypass,
+19,0x10000068,r0,16,build/verifypin_v0_O2.elf,11223344,65536,True,0,2,bypass,
+19,0x10000068,r0,17,build/verifypin_v0_O2.elf,11223344,131072,True,0,2,bypass,
+19,0x10000068,r0,18,build/verifypin_v0_O2.elf,11223344,262144,True,0,2,bypass,
+19,0x10000068,r0,19,build/verifypin_v0_O2.elf,11223344,524288,True,0,2,bypass,
+19,0x10000068,r0,20,build/verifypin_v0_O2.elf,11223344,1048576,True,0,2,bypass,
+19,0x10000068,r0,21,build/verifypin_v0_O2.elf,11223344,2097152,True,0,2,bypass,
+19,0x10000068,r0,22,build/verifypin_v0_O2.elf,11223344,4194304,True,0,2,bypass,
+19,0x10000068,r0,23,build/verifypin_v0_O2.elf,11223344,8388608,True,0,2,bypass,
+19,0x10000068,r0,24,build/verifypin_v0_O2.elf,11223344,16777216,True,0,2,bypass,
+19,0x10000068,r0,25,build/verifypin_v0_O2.elf,11223344,33554432,True,0,2,bypass,
+19,0x10000068,r0,26,build/verifypin_v0_O2.elf,11223344,67108864,True,0,2,bypass,
+19,0x10000068,r0,27,build/verifypin_v0_O2.elf,11223344,134217728,True,0,2,bypass,
+19,0x10000068,r0,28,build/verifypin_v0_O2.elf,11223344,268435456,True,0,2,bypass,
+19,0x10000068,r0,29,build/verifypin_v0_O2.elf,11223344,536870912,True,0,2,bypass,
+19,0x10000068,r0,30,build/verifypin_v0_O2.elf,11223344,1073741824,True,0,2,bypass,
+19,0x10000068,r0,31,build/verifypin_v0_O2.elf,11223344,2147483648,True,0,2,bypass,

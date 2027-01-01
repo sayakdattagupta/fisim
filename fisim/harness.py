@@ -35,6 +35,8 @@ def write_results(run_data, output_path):
     fieldnames = [
         "position",
         "address",
+        "register",
+        "bit",
         "ELF",
         "PIN",
         "rval",
@@ -54,6 +56,8 @@ def write_results(run_data, output_path):
             row = {
                 "position": run.get("position", ""),
                 "address": run.get("address", ""),
+                "register": run.get("register", ""),
+                "bit": run.get("bit", ""),
                 "ELF": run["ELF"],
                 "PIN": run["PIN"],
                 "rval": rval,
