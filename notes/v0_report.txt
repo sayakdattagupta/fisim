@@ -1,0 +1,50 @@
+=== results/skip_v0.csv ===
+build/verifypin_v0_O0.elf | 0x1000000a | cBytes:9 | 2
+build/verifypin_v0_O0.elf | 0x10000010 | cBytes:11 | 2
+build/verifypin_v0_O0.elf | 0x10000014 | cBytes:13 | 2
+build/verifypin_v0_O0.elf | 0x10000030 | cBytes:15 | 1
+build/verifypin_v0_O0.elf | 0x10000032 | cBytes:13 | 3
+build/verifypin_v0_O0.elf | 0x10000038 | cBytes:13 | 5
+build/verifypin_v0_O0.elf | 0x1000003a | cBytes:13 | 5
+build/verifypin_v0_O0.elf | 0x1000003c | cBytes:13 | 2
+build/verifypin_v0_O0.elf | 0x1000003e | cBytes:13 | 5
+build/verifypin_v0_O0.elf | 0x10000062 | verify_pin:25 | 2
+build/verifypin_v0_O0.elf | 0x10000070 | verify_pin:25 | 2
+build/verifypin_v0_O0.elf | 0x10000084 | verify_pin:33 | 2
+build/verifypin_v0_O0.elf | 0x10000092 | verify_pin:35 | 2
+build/verifypin_v0_O2.elf | 0x1000004e | cBytes:14 | 1
+build/verifypin_v0_O2.elf | 0x10000050 | cBytes:13 | 3
+build/verifypin_v0_O2.elf | 0x10000052 | cBytes:13 | 3
+build/verifypin_v0_O2.elf | 0x10000068 | verify_pin:24 | 2
+
+=== results/flip_v0.csv ===
+build/verifypin_v0_O0.elf | 0x10000014 | cBytes:13 | 60
+build/verifypin_v0_O0.elf | 0x1000001a | cBytes:14 | 18
+build/verifypin_v0_O0.elf | 0x1000001c | cBytes:14 | 18
+build/verifypin_v0_O0.elf | 0x1000001e | cBytes:14 | 18
+build/verifypin_v0_O0.elf | 0x1000002e | cBytes:15 | 2
+build/verifypin_v0_O0.elf | 0x10000032 | cBytes:13 | 92
+build/verifypin_v0_O0.elf | 0x10000034 | cBytes:13 | 90
+build/verifypin_v0_O0.elf | 0x10000038 | cBytes:13 | 150
+build/verifypin_v0_O0.elf | 0x1000003a | cBytes:13 | 5
+build/verifypin_v0_O0.elf | 0x10000042 | cBytes:19 | 2
+build/verifypin_v0_O0.elf | 0x10000062 | verify_pin:25 | 2
+build/verifypin_v0_O0.elf | 0x1000006c | verify_pin:25 | 2
+build/verifypin_v0_O0.elf | 0x10000084 | verify_pin:33 | 64
+build/verifypin_v0_O0.elf | 0x10000092 | verify_pin:35 | 64
+build/verifypin_v0_O0.elf | 0x10000094 | verify_pin:37 | 64
+build/verifypin_v0_O2.elf | 0x10000024 | verify_pin:22 | 64
+build/verifypin_v0_O2.elf | 0x1000002c | verify_pin:22 | 2
+build/verifypin_v0_O2.elf | 0x1000003c | verify_pin:23 | 2
+build/verifypin_v0_O2.elf | 0x1000004a | cBytes:14 | 3
+build/verifypin_v0_O2.elf | 0x10000068 | verify_pin:24 | 64
+
+Campaign	bypass	counter	crash	hang	no effect	Total	Bypass %
+Flip, O0, 11223344	161	125	273	0	593	1152	14.0
+Flip, O0, deadbe00	490	125	489	0	1200	2304	21.3
+Flip, O2, 11223344	66	84	48	1	217	416	15.9
+Flip, O2, deadbe00	69	84	120	20	507	800	8.6
+Skip, O0, 11223344	11	8	22	0	20	61	18.0
+Skip, O0, deadbe00	24	8	34	0	46	112	21.4
+Skip, O2, 11223344	1	5	5	0	10	21	4.8
+Skip, O2, deadbe00	8	5	5	0	27	45	17.8
